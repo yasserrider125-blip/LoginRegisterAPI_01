@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|c:\\users\\ait pc 7\\desktop\\yasser web api\\loginregisterapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|c:\\users\\ait pc 7\\desktop\\yasser web api\\loginregisterapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|c:\\users\\ait pc 7\\desktop\\yasser web api\\loginregisterapi\\loginregisterapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|solutionrelative:loginregisterapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|c:\\users\\ait pc 7\\desktop\\yasser web api\\loginregisterapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|solutionrelative:model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|c:\\users\\ait pc 7\\desktop\\yasser web api\\loginregisterapi\\loginregisterapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A7271353-6A29-47FF-91BE-63E710F174A3}|LoginRegisterAPI.csproj|solutionrelative:loginregisterapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:14:40.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginRegisterAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\LoginRegisterAPI.csproj",
+              "RelativeDocumentMoniker": "LoginRegisterAPI.csproj",
+              "ToolTip": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\LoginRegisterAPI.csproj",
+              "RelativeToolTip": "LoginRegisterAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-24T12:08:26.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T12:50:08.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginRegisterAPI.http",
+              "DocumentMoniker": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\LoginRegisterAPI.http",
+              "RelativeDocumentMoniker": "LoginRegisterAPI.http",
+              "ToolTip": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\LoginRegisterAPI.http",
+              "RelativeToolTip": "LoginRegisterAPI.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-24T12:08:16.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Model\\User.cs",
+              "ToolTip": "C:\\Users\\AIT PC 7\\Desktop\\Yasser Web API\\LoginRegisterAPI\\Model\\User.cs",
+              "RelativeToolTip": "Model\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T12:42:03.22Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.csproj.AssemblyReference.cache
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.AssemblyInfoInputs.cache
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.AssemblyInfo.cs
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.csproj.CoreCompileInputs.cache
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\AIT PC 7\Desktop\Yasser Web API\LoginRegisterAPI\obj\Debug\net8.0\LoginRegisterAPI.MvcApplicationPartsAssemblyInfo.cache
